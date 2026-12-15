@@ -1,0 +1,65 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "assetlib_auth_method": "PER_LIBRARY",
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "relevo_3d",
+      "name": "Relevo 3D (imagem pra plane com relevo)",
+      "tagline": "Desenho 2D vira plane com relevo: olhos e boca fundos, dentes atras e depth map",
+      "version": "1.0.0",
+      "type": "add-on",
+      "maintainer": "Murilo",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "permissions": {
+        "files": "Salva o depth map, normal map e as regioes do lado da imagem"
+      },
+      "tags": [
+        "Import-Export",
+        "Mesh"
+      ],
+      "platforms": [
+        "windows-x64"
+      ],
+      "python_versions": [
+        "3.11"
+      ],
+      "archive_url": "https://github.com/murilogoncalvesdelima01-star/relevo3d-blender/releases/download/v1.0.0/relevo_3d-1.0.0-py311.zip",
+      "archive_size": 14677654,
+      "archive_hash": "sha256:d67e69e925b7a51cd452c13445088948020beaaf1788c1b870667d21901cd461"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "relevo_3d",
+      "name": "Relevo 3D (imagem pra plane com relevo)",
+      "tagline": "Desenho 2D vira plane com relevo: olhos e boca fundos, dentes atras e depth map",
+      "version": "1.0.0",
+      "type": "add-on",
+      "maintainer": "Murilo",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "permissions": {
+        "files": "Salva o depth map, normal map e as regioes do lado da imagem"
+      },
+      "tags": [
+        "Import-Export",
+        "Mesh"
+      ],
+      "platforms": [
+        "windows-x64"
+      ],
+      "python_versions": [
+        "3.13"
+      ],
+      "archive_url": "https://github.com/murilogoncalvesdelima01-star/relevo3d-blender/releases/download/v1.0.0/relevo_3d-1.0.0-py313.zip",
+      "archive_size": 14352996,
+      "archive_hash": "sha256:f83a9762ce4d980fa0e3249e12a313c2df7c9aaccacbedc27245f4f5d2d3cb94"
+    }
+  ]
+}
